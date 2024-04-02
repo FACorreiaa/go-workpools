@@ -4,6 +4,8 @@ import (
 	"fmt"
 	"log"
 	"net/http"
+
+	withctx "github.com/FACorreiaa/go-workpools/context"
 )
 
 type Site struct {
@@ -53,4 +55,6 @@ func main() {
 		result := <-results
 		log.Println(result)
 	}
+	withctx.RunContext()
+
 }
