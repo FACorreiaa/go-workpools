@@ -1,1 +1,1 @@
-# go-workpools
+# Go Workpools
